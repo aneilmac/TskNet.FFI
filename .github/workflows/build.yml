@@ -63,5 +63,19 @@ jobs:
                       --with-libvslvm=${{ github.workspace }}/dependencies
           make
           make install
-  
+      - name: Set up Clang (Linux)
+        uses: egor-tensin/setup-clang@v2
+        with:
+          version: 21
+          platform: x64
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+      - name: Generate FFI bindings
+        run: dotnet run --project src/Generator/Generator.csproj
+        env:
+          TSK_GENERATOR_TskConfig__IncludeDirectoriesLinux__0: /usr/lib/clang/21/include
+      - name: Generate FFI bindings
+        run: dotnet run --project src/Generator/Generator.csproj
+        env:
+          TSK_GENERATOR_TskConfig__IncludeDirectoriesLinux__0: /usr/lib/clang/21/include
       
