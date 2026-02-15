@@ -10,7 +10,7 @@
     <PropertyGroup>
         <_Year>$([System.DateTime]::Now.ToString('yyyy'))</_Year>
         <Authors>aneilmac</Authors>
-        <Copyright>Copyright © 2025-$(_Year) $(Authors)</Copyright>
+        <Copyright>Copyright © 2026-$(_Year) $(Authors)</Copyright>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <PackageTags>Sleuthkit;libtsk</PackageTags>
         <Description>libtsk FFI wrapper for C#</Description>
