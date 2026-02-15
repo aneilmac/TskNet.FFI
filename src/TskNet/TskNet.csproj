@@ -24,4 +24,7 @@
             <PrivateAssets>All</PrivateAssets>
         </PackageReference>
     </ItemGroup>
+    <ItemGroup>
+        <None Include="$(ROOTDIR)README.md" Pack="true" PackagePath="\"/>
+    </ItemGroup>
 </Project>

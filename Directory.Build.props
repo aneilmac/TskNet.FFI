@@ -2,7 +2,6 @@
 <Project>
     <PropertyGroup>
         <RootDir>$(MSBuildThisFileDirectory)</RootDir>
-        <LibDir>$(RootDir)libs</LibDir>
         <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     </PropertyGroup>
 </Project>
