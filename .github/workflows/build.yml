@@ -61,12 +61,12 @@ jobs:
         run: |
           ./bootstrap
           ./configure --prefix=${{ github.workspace }}/build \
-                      --with-afflib=${{ github.workspace }}/dependencies/lib \
-                      --with-libbfio=${{ github.workspace }}/dependencies/lib \
-                      --with-libewf=${{ github.workspace }}/dependencies/lib \
-                      --with-libvhdi=${{ github.workspace }}/dependencies/lib \
-                      --with-libvmdk=${{ github.workspace }}/dependencies/lib \
-                      --with-libslvm=${{ github.workspace }}/dependencies/lib
+                      --with-afflib=${{ github.workspace }}/dependencies \
+                      --with-libbfio=${{ github.workspace }}/dependencies \
+                      --with-libewf=${{ github.workspace }}/dependencies \
+                      --with-libvhdi=${{ github.workspace }}/dependencies \
+                      --with-libvmdk=${{ github.workspace }}/dependencies \
+                      --with-libslvm=${{ github.workspace }}/dependencies
           make
           make install
   
