@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="src/Tsk/Tsk.csproj" />
   <Project Path="src/Generator/Generator.csproj" />
-  <Project Path="tests/Tsk.Tests.csproj" />
+  <Project Path="src/TskNet/TskNet.csproj" />
+  <Project Path="tests/TskNet.Tests.csproj" />
 </Solution>

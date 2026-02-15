@@ -4,6 +4,8 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <RootNamespace>TskNet</RootNamespace>
+        <AssemblyName>TskNet.FFI</AssemblyName>
     </PropertyGroup>
     <PropertyGroup>
         <_Year>$([System.DateTime]::Now.ToString('yyyy'))</_Year>

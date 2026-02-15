@@ -18,8 +18,8 @@ jobs:
       - name: Generate .NET bindings
         uses: ./.github/actions/generate-bindings
       - name: Restore dependencies
-        run: dotnet restore
+        run: dotnet restore tests/Tsk.Tests.csproj
       - name: Build
-        run: dotnet build -c ${{ matrix.configuration }} --no-restore
+        run: dotnet build -c ${{ matrix.configuration }} --no-restore  tests/Tsk.Tests.csproj
       - name: Test
         run: dotnet test -c ${{ matrix.configuration }} --no-build --report-xunit-trx --report-xunit-trx-filename "testResults.trx"
