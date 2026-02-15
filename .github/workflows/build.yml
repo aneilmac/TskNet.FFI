@@ -44,6 +44,7 @@ jobs:
       repo-ref: 20240414
       dependencies: autoconf automake autopoint libtool pkg-config
   build-sleuthkit:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
