@@ -49,6 +49,8 @@ jobs:
         with:
           merge-multiple: true
           path: dependencies
+      - name: install_dependencies
+        run: sudo apt-get -y install libcurl4-openssl-dev
       - name: Generate sleuthkit
         working-directory: ./sleuthkit
         run: |
