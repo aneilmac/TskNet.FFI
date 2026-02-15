@@ -2,9 +2,8 @@ name: Publish
 
 on:
   workflow_dispatch:
-  workflow_call:
-  pull_request:
-    branches: [ "main", "develop" ]
+  push:
+    branches: [ "develop" ]
     
 jobs:
   test:
