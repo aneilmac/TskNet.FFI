@@ -7,9 +7,6 @@ runs:
       if: startsWith(matrix.os, 'ubuntu-')
       working-directory: ./sleuthkit
       shell: bash
-      run: ./bootstrap
-    - name: Run bootstrap (Linux)
-      if: startsWith(matrix.os, 'ubuntu-')
-      working-directory: ./sleuthkit
-      shell: bash
-      run: ./configure
+      run: | 
+           ./bootstrap
+           ./configure

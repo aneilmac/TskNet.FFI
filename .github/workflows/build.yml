@@ -43,4 +43,25 @@ jobs:
       repo-name: libyal/libbfio
       repo-ref: 20240414
       dependencies: autoconf automake autopoint libtool pkg-config
+  build-sleuthkit:
+    - uses: actions/checkout@v6
+      with:
+        fetch-depth: 0
+        submodules: recursive
+    - name: Download artifacts
+      uses: actions/download-artifact@v5
+    - name: Generate sleuthkit
+      working-directory: ./sleuthkit
+      run: |
+        ./bootstrap.sh
+        ./configure --prefix=${{ github.workspace }}/build \
+                    --with-afflib=${{ github.workspace }}/build/lib \
+                    --with-libbfio=${{ github.workspace }}/build/lib \
+                    --with-libewf=${{ github.workspace }}/build/lib \
+                    --with-libvhdi=${{ github.workspace }}/build/lib \
+                    --with-libvmdk=${{ github.workspace }}/build/lib \
+                    --with-libslvm=${{ github.workspace }}/build/lib
+        make
+        make install
+
     
