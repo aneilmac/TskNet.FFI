@@ -8,13 +8,6 @@ jobs:
     uses: ./.github/workflows/build-aff-lib.yml
     with:
       artifact-name: libaff
-  build-ewf:
-    uses: ./.github/workflows/build-libyal-dependency.yml
-    with:
-      artifact-name: libewf
-      repo-name: libyal/libewf
-      repo-ref: 20240506 
-      dependencies: autoconf automake autopoint build-essential libfuse3-dev
   build-vhdi:
     uses: ./.github/workflows/build-libyal-dependency.yml
     with:
@@ -63,10 +56,9 @@ jobs:
           ./configure --prefix=${{ github.workspace }}/build \
                       --with-afflib=${{ github.workspace }}/dependencies \
                       --with-libbfio=${{ github.workspace }}/dependencies \
-                      --with-libewf=${{ github.workspace }}/dependencies \
                       --with-libvhdi=${{ github.workspace }}/dependencies \
                       --with-libvmdk=${{ github.workspace }}/dependencies \
-                      --with-libslvm=${{ github.workspace }}/dependencies
+                      --with-libvslvm=${{ github.workspace }}/dependencies
           make
           make install
   
