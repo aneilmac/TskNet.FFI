@@ -53,17 +53,20 @@ jobs:
           submodules: recursive
       - name: Download artifacts
         uses: actions/download-artifact@v5
+        with:
+          merge-multiple: true
+          path: dependencies
       - name: Generate sleuthkit
         working-directory: ./sleuthkit
         run: |
           ./bootstrap
           ./configure --prefix=${{ github.workspace }}/build \
-                      --with-afflib=${{ github.workspace }}/build/lib \
-                      --with-libbfio=${{ github.workspace }}/build/lib \
-                      --with-libewf=${{ github.workspace }}/build/lib \
-                      --with-libvhdi=${{ github.workspace }}/build/lib \
-                      --with-libvmdk=${{ github.workspace }}/build/lib \
-                      --with-libslvm=${{ github.workspace }}/build/lib
+                      --with-afflib=${{ github.workspace }}/dependencies/lib \
+                      --with-libbfio=${{ github.workspace }}/dependencies/lib \
+                      --with-libewf=${{ github.workspace }}/dependencies/lib \
+                      --with-libvhdi=${{ github.workspace }}/dependencies/lib \
+                      --with-libvmdk=${{ github.workspace }}/dependencies/lib \
+                      --with-libslvm=${{ github.workspace }}/dependencies/lib
           make
           make install
   
