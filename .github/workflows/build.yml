@@ -55,7 +55,7 @@ jobs:
       - name: Generate sleuthkit
         working-directory: ./sleuthkit
         run: |
-          ./bootstrap.sh
+          ./bootstrap
           ./configure --prefix=${{ github.workspace }}/build \
                       --with-afflib=${{ github.workspace }}/build/lib \
                       --with-libbfio=${{ github.workspace }}/build/lib \
