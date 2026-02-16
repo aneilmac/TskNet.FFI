@@ -1,8 +1,9 @@
-# TskNet
+# TskNet.FFI
 
 .NET bindings for [Sleuthkit][TSK].
 
-This module contains bindings only. It does not contain the sleuthkit libraries.
+This module contains bindings only. 
+It does not contain the sleuthkit libraries.
 
 ## Generating FFI bindings
 
