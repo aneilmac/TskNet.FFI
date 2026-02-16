@@ -15,8 +15,8 @@
         <PackageTags>Sleuthkit;libtsk</PackageTags>
         <Description>libtsk FFI wrapper for C#</Description>
         <PackageReadmeFile>README.md</PackageReadmeFile>
-        <RepositoryUrl>https://github.com/aneilmac/TskNet</RepositoryUrl>
-        <PackageProjectUrl>https://github.com/aneilmac/TskNet</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/aneilmac/TskNet.FFI</RepositoryUrl>
+        <PackageProjectUrl>https://github.com/aneilmac/TskNet.FFI</PackageProjectUrl>
         <RepositoryType>git</RepositoryType>
     </PropertyGroup>
     <ItemGroup>
