@@ -29,7 +29,7 @@ jobs:
       - name: Publish
         run: dotnet pack -c ${{ matrix.configuration }} --no-build src/TskNet
       - name: Upload nupkg
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: TskNet-nupkg
           path: src/TskNet/bin/Release/TskNet.FFI.*.nupkg
